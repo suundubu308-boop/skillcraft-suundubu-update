@@ -1,0 +1,7 @@
+{
+  "version": "5.99.25",
+  "file": "skillcraft.jar",
+  "sha256": "1c7bd8834abcc542aaf449a8ff88637590df6e3b63c8eba48d94187ecba6998b",
+  "extras": [],
+  "remove": ["emotecraft"]
+}
